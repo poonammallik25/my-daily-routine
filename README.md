@@ -7,10 +7,10 @@ A private daily routine app for your phone. It installs to the home screen like 
 Built by **Poonam Mallik**.
 
 <p>
-  <img src="screenshots/03-today-planned.png" width="200" alt="Today screen with planned tasks" />
-  <img src="screenshots/04-today-partial.png" width="200" alt="Today screen while ticking off tasks" />
-  <img src="screenshots/05-tomorrow-planned.png" width="200" alt="Tomorrow planned in advance" />
-  <img src="screenshots/06-lock.png" width="200" alt="PIN lock screen" />
+  <img src="MDR/screenshots/03-today-planned.png" width="200" alt="Today screen with planned tasks" />
+  <img src="MDR/screenshots/04-today-partial.png" width="200" alt="Today screen while ticking off tasks" />
+  <img src="MDR/screenshots/05-tomorrow-planned.png" width="200" alt="Tomorrow planned in advance" />
+  <img src="MDR/screenshots/06-lock.png" width="200" alt="PIN lock screen" />
 </p>
 
 ## Why I built it
