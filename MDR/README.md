@@ -4,7 +4,7 @@
 
 A private daily routine app for your phone. It installs to the home screen like a real app, works without internet, and keeps all your data on your own phone.
 
-Built by **[Your Name]**.
+Built by **Poonam Mallik**.
 
 <p>
   <img src="screenshots/03-today-planned.png" width="200" alt="Today screen with planned tasks" />
